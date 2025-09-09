@@ -1,0 +1,42 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  darkMode: ["class"],
+  content: [
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./pages/**/*.{js,ts,jsx,tsx,mdx}",
+    "./components/**/*.{js,ts,jsx,tsx,mdx}",
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    screens: {
+      sm: "640px",
+      md: "768px",
+      lg: "960px",
+      xl: "1200px",
+    },
+    fontFamily: {
+      primary: ["var(--font-dm-sans)"],
+      secondary: ["var(--font-barlow)"],
+    },
+    container: {
+      center: true,
+      padding: "15px",
+    },
+
+    extend: {
+      colors: {
+        primary: "#121315",
+        secondary: "#666666",
+        accent: "#ffca3b",
+        border: "#d7d7d7",
+      },
+      boxShadow: {
+        custom: "0px 4px 54px rgba(18, 19, 21, 0.06)",
+      },
+      backgroundImage: {
+        hero: "url('../assets/img/hero/bg.jpg')",
+      },
+    },
+  },
+  plugins: [require("tailwindcss-animate")],
+};
